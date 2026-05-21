@@ -1,0 +1,14 @@
+# Build artifacts
+*.exe
+icon.ico
+
+# Test screenshots
+*.png
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
